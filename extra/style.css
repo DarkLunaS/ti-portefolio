@@ -1,0 +1,530 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #1e2a38;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    background: linear-gradient(135deg, #1e2a38, #0f172a);
+}
+
+
+/* Navbar*/
+.nav-bar {
+    background: linear-gradient(to bottom, #dcdcdc, #bfbfbf);
+    padding: 10px;
+    border-radius: 0 0 8px 8px;
+    box-shadow: inset 0 2px 3px rgba(255,255,255,0.6),
+                inset 0 -2px 3px rgba(0,0,0,0.2);
+    margin-top: 0;
+    padding-top: 0px;
+}
+
+.nav-tabs {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-tabs li {
+    background: linear-gradient(to bottom, #1e2a38, #0f172a);
+    border-bottom: none;
+    border-radius: 0px 0px 6px 6px;
+    box-shadow: 
+        inset 0 1px 0 rgba(255,255,255,0.8),
+        0 2px 3px rgba(0,0,0,0.15);
+}
+
+.nav-tabs li a {
+    display: block;
+    padding: 10px 18px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #cbd5e1; /* cinza claro */
+}
+
+/* TAB ATIVA (removido de momento) */
+.nav-tabs li.active {
+    background: linear-gradient(to bottom, #2a3a4f, #1e2a38);
+    position: relative;
+}
+
+.nav-tabs li.active a {
+    color: #e09512; /* laranja mais suave */
+}
+
+/* HOVER */
+.nav-tabs li:hover {
+    background: linear-gradient(to bottom, #486d9a, #172233);
+}
+
+/* fim da navbar */
+
+section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1e2a38;
+}
+
+/* apenas para o texto sobre mim*/
+.about-box {
+    border: 3px solid #1e2a38;
+    border-radius: 0px 0px 8px 8px;
+    border-top: none;
+    padding: 20px;
+    background: white;
+    color: #333;
+    margin-top: -20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#sobre .section-title {
+    padding-bottom: 25px;
+}
+
+#competencias .section-title {
+    padding-bottom: 25px;
+}
+
+#formacao .section-title {
+    /* background: linear-gradient(to bottom, #243e5f, #030810); */
+}
+
+#competencias .cards {
+    margin-top: -20px;
+    padding: 20px;
+    background: white;
+    border: 3px solid #1e2a38;
+    border-top: none;
+    border-radius: 0 0 10px 10px;    
+}
+
+/* qualquer section que use no título */
+.section-title {
+    text-align: center;
+
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+
+    transition: all 0.25s ease;
+
+    /* background: linear-gradient(to bottom, #2b3c4f, #0f172a); */
+    background: linear-gradient(to bottom, #243e5f, #030810);
+
+    box-shadow: 
+        inset 0 1px 0 rgba(255,255,255,0.05),
+        0 4px 10px rgba(0,0,0,0.3);
+}
+
+.section-title h2 {
+    margin: 0;
+    color: #cbd5e1;
+}
+
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(to bottom, #486d9a, #172233);
+    color: #cbd5e1;
+    
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+
+    min-height: 80px;
+    flex : 1 1 100px;
+
+    box-shadow: 
+        inset 0 1px 0 rgba(255,255,255,0.05),
+        0 4px 10px rgba(0,0,0,0.3);
+
+    transition: all 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(to bottom, #1e2a38, #0f172a);
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.3),
+        0 6px 15px rgba(0,0,0,0.4);
+
+    transition: all 0.25s ease;
+}
+
+/* fim cards */
+
+
+/* ─── PROJECT TABS (estilo navbar) ───────────────────────── */
+
+.projects-tabs {
+    display: flex;
+    /* justify-content: center; */
+    gap: 5px;
+
+    background: linear-gradient(to bottom, #dcdcdc, #bfbfbf);
+    padding: 10px;
+    border-radius: 8px 8px 0 0;
+
+    box-shadow: 
+        inset 0 2px 3px rgba(255,255,255,0.6),
+        inset 0 -2px 3px rgba(0,0,0,0.2);
+
+    margin-bottom: -30px; /* manter o estilo da navbar*/
+}
+
+/* botão tipo separador */
+.proj-tab {
+    background: linear-gradient(to bottom, #1e2a38, #0f172a);
+    color: #cbd5e1;
+    border: none;
+
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+
+    border-radius: 6px 6px 0 0;
+
+    box-shadow: 
+        inset 0 1px 0 rgba(255,255,255,0.6),
+        0 2px 3px rgba(0,0,0,0.2);
+
+    transition: all 0.2s ease;
+}
+
+/* hover */
+.proj-tab:hover {
+    background: linear-gradient(to bottom, #486d9a, #172233);
+}
+
+
+.proj-tab.active {
+    background: linear-gradient(to bottom, #2a3a4f, #1e2a38);
+    color: #e09512;
+
+    position: relative;
+    z-index: 2;
+}
+
+.proj-content {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+
+    background: #2a3a4f; /* igual ao tab ativo */
+    color: #cbd5e1;
+    padding: 30px;
+
+    border-radius: 0 0 8px 8px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.proj-content.active {
+    display: block;
+    opacity: 1;
+}
+
+/* layout interno */
+.proj-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    /* align-items: start; */
+}
+
+/* alinhar a imagem ao topo em vez de o fazer no layout da grid */
+.proj-image {
+    align-self: start;
+}
+
+/* placeholder imagem */
+.img-placeholder {
+    width: 100%;
+    /* height: 200px; */
+    aspect-ratio: 16 / 9;
+    background: #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    border-radius: 10px;
+    font-weight: bold;
+
+    padding: 0;
+}
+.img-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* ou contain */
+    border-radius: 10px;
+}
+
+/* responsivo 768px*/
+@media (max-width: 1000px) {
+    .proj-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* texto tabs */
+    .proj-info {
+        max-width: 100%;
+    }
+}
+
+.proj-info h3 {
+    margin-bottom: 10px;
+}
+
+.proj-info p {
+    line-height: 1.6;
+}
+
+.proj-info {
+    text-align: left;
+}
+
+.proj-info a {
+    color : #e09512;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.proj-info a:hover {
+    /* text-decoration: underline; */
+    color: #ffaa00;
+}
+
+
+/* *** FIM PROJETOS TAB *** */
+
+.hidden {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1e2a38;
+    color: white;
+    margin-top: 40px;
+}
+
+
+/* --- ACCORDION --- */
+.accordion-item {
+    background: #1e2a38;
+    color: #cbd5e1;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+
+    /* esconder o conteúdo quando passa o limite 
+    neste caso mantém o estilo redondo dos cantos,
+    caso contrário ficaria quadrado */
+    overflow: hidden;
+}
+
+.accordion-item.active .acc-content {
+    max-height: 1000px; /* suficientemente grande */
+    /* padding: 20px; */ /* remover por causa dos botões dentro em cada item */
+}
+
+.accordion-item.active .acc-header {
+    background: linear-gradient(to bottom, #2a3a4f, #1e2a38);
+    color: #e09512;
+
+    box-shadow: 
+        inset 0 1px 0 rgba(255,255,255,0.2),
+        0 2px 3px rgba(0,0,0,0.2);
+}
+
+.acc-header {
+    padding: 25px; 
+    cursor: pointer; 
+    display: flex; 
+    justify-content: space-between; 
+    font-weight: bold;
+
+    background: linear-gradient(to bottom, #1e2a38, #0f172a);
+    transition: all 0.2s ease;
+}
+
+/* manter os botões na mesma posição dentro dos items do accordion */
+.acc-inner {
+    padding: 20px;
+}
+
+.acc-header:hover {
+    background: linear-gradient(to bottom, #486d9a, #172233);
+}
+
+.acc-content { 
+    max-height: 0; 
+    overflow: hidden; 
+    /* transition: 0.4s;  */
+    transition: max-height 0.4s ease;
+    background: #0f172a;
+    padding: 0 20px;
+    /* padding: 20px; */
+}
+
+.acc-content embed {
+    width: 100%;
+    height: 600px;
+}
+
+/* ESTILO DO ICONE NO ACCORDION */
+/* o "ícone" (texto) roda */
+.acc-icon {
+    transition: transform 0.3s ease;
+    font-size: 14px;
+    display: inline-block; /* importante para rodar corretamente */
+    opacity: 0.8;
+}
+
+/* quando aberto roda */
+.accordion-item.active .acc-icon {
+    transform: rotate(180deg);
+}
+
+.acc-header span {
+    margin-left: auto;
+}
+
+
+
+/* --- MODAL IMAGEM --- */
+.img-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    
+    background: rgba(15, 23, 42, 0.85); /* azul escuro */
+    backdrop-filter: blur(5px);
+    
+    align-items: center;
+    justify-content: center;
+}
+
+.img-modal-content {
+    max-width: 90%;
+    max-height: 85%;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+
+/* botão fechar */
+.img-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 40px;
+    color: #cbd5e1;
+    cursor: pointer;
+}
+
+/* cursor clickable nas imagens */
+.proj-image img {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.proj-image img:hover {
+    transform: scale(1.02);
+}
+
+/* botões do PDF */
+.pdf-list {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.pdf-list button {
+    background: #2c3e50;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.pdf-list button:hover {
+    background: linear-gradient(to bottom, #486d9a, #172233);
+}
+
+.pdf-list button.active {
+    background: linear-gradient(to bottom, #2a3a4f, #1e2a38);
+    color: #e09512;
+    /* box-shadow: 0 0 6px rgba(247, 156, 10, 0.512); */
+    position: relative;
+    z-index: 1;
+}
+
+
+/* apenas para o que está dentro de contacto */
+.contact-box {
+    display: inline-block; /* mantém centrado como bloco */
+    text-align: right;      /* alinha conteúdo interno */
+    /* left puxa o email para alinhar por cima do inicio de Telefone*/
+}
+
+.contact-line {
+    display: flex;
+    gap: 10px;
+    margin: 5px 0;
+}
+
+.label {
+    /* display: inline-block; */
+    min-width: 90px; /* força alinhamento */
+    font-weight: bold;
+}
+
+.email-hidden {
+  cursor: pointer;
+  color: #e09512;
+  font-weight: bold;
+}
